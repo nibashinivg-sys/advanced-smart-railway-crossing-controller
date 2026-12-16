@@ -56,7 +56,7 @@ Emergency stop or an unmatched exit moves the system to SYSTEM_FAULT.
 2. Copy in sketch.ino and libraries.txt.
 3. Wire the parts as in the pin table and start the simulation.
 
-See [test cases](docs/test-cases.md).
+
 
 ## Known limitations
 
